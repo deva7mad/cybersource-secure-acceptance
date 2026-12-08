@@ -8,6 +8,7 @@
 [![docs.rs](https://docs.rs/cybersource-secure-acceptance/badge.svg)](https://docs.rs/cybersource-secure-acceptance)
 [![CI](https://github.com/deva7mad/cybersource-secure-acceptance/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/cybersource-secure-acceptance/actions/workflows/ci.yml)
 [![License](https://img.shields.io/crates/l/cybersource-secure-acceptance.svg)](#license)
+[![Docs site](https://img.shields.io/badge/docs-site-ce422b)](https://deva7mad.github.io/cybersource-secure-acceptance/)
 
 </div>
 
@@ -151,7 +152,7 @@ A valid signed reply can reach you more than once: CyberSource may post it to bo
 - **Handle each order once.** Check it isn't already paid, or store `transaction_id()` in a unique column.
 - **Optionally** call `.with_max_reply_age(3600)` to reject replies whose signed `signed_date_time` is older than an hour (`Error::ExpiredReply`). It's off by default because CyberSource's docs don't say whether that timestamp is the reply's or the original request's. Test a full, slow checkout before turning it on.
 
-## 🛠️ Development
+## 💻 Development
 
 ```sh
 cargo test
