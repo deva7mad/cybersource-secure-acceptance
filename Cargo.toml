@@ -1,0 +1,23 @@
+[package]
+name = "cybersource-secure-acceptance"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Sign CyberSource Secure Acceptance Hosted Checkout requests and verify the signed replies. Framework-agnostic, no HTTP client."
+license = "MIT OR Apache-2.0"
+authors = ["Ahmad Elkenany <dev.elknany@gmail.com>"]
+repository = "https://github.com/deva7mad/cybersource-secure-acceptance"
+readme = "README.md"
+keywords = ["cybersource", "payments", "secure-acceptance", "checkout", "hmac"]
+categories = ["web-programming", "cryptography", "api-bindings"]
+
+[dependencies]
+base64 = "0.23"
+hmac = "0.13"
+sha2 = "0.11"
+subtle = "2.6"
+time = { version = "0.3", features = ["formatting", "parsing", "macros"] }
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+time = { version = "0.3", features = ["formatting", "parsing", "macros"] }
